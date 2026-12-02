@@ -101,8 +101,8 @@ text,tspan{white-space:pre}</style>
 <rect class="week" x="819.6" y="139.3" width="13.4" height="10.7" rx="1" fill="#9370db" fill-opacity="0.85"><animate attributeName="height" from="0" to="10.7" dur="0.9s" begin="0.588s" fill="freeze"/><animate attributeName="y" from="150" to="139.3" dur="0.9s" begin="0.588s" fill="freeze"/></rect>
 <rect class="week" x="835.9" y="148.0" width="13.4" height="2.0" rx="1" fill="#9370db" fill-opacity="0.85"><animate attributeName="height" from="0" to="2.0" dur="0.9s" begin="0.600s" fill="freeze"/><animate attributeName="y" from="150" to="148.0" dur="0.9s" begin="0.600s" fill="freeze"/></rect>
 <rect class="week" x="852.3" y="148.0" width="13.4" height="2.0" rx="1" fill="#9370db" fill-opacity="0.85"><animate attributeName="height" from="0" to="2.0" dur="0.9s" begin="0.612s" fill="freeze"/><animate attributeName="y" from="150" to="148.0" dur="0.9s" begin="0.612s" fill="freeze"/></rect>
-<rect class="week" x="868.6" y="148.0" width="13.4" height="2.0" rx="1" fill="#9370db" fill-opacity="0.85"><animate attributeName="height" from="0" to="2.0" dur="0.9s" begin="0.624s" fill="freeze"/><animate attributeName="y" from="150" to="148.0" dur="0.9s" begin="0.624s" fill="freeze"/></rect>
+<rect class="week" x="868.6" y="145.2" width="13.4" height="4.8" rx="1" fill="#9370db" fill-opacity="0.85"><animate attributeName="height" from="0" to="4.8" dur="0.9s" begin="0.624s" fill="freeze"/><animate attributeName="y" from="150" to="145.2" dur="0.9s" begin="0.624s" fill="freeze"/></rect>
 <text x="18" y="168" font-size="10.5px" fill="#8b949e">Nov ’25</text>
-<text x="450" y="168" font-size="10.5px" text-anchor="middle" fill="#8b949e"><tspan fill="#e6edf3">3,489</tspan> contributions · weekly, last 12 months</text>
-<text x="882" y="168" font-size="10.5px" text-anchor="end" fill="#8b949e">Nov ’26</text>
+<text x="450" y="168" font-size="10.5px" text-anchor="middle" fill="#8b949e"><tspan fill="#e6edf3">3,491</tspan> contributions · weekly, last 12 months</text>
+<text x="882" y="168" font-size="10.5px" text-anchor="end" fill="#8b949e">Dec ’26</text>
 </svg>
